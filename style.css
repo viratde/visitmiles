@@ -1,0 +1,29 @@
+/* VisitMiles website — plain CSS, system fonts only, no external requests. Colors from spec 07. */
+:root { --primary:#1F57C3; --text:#16202E; --text2:#5B6472; --bg:#F4F6F9; --surface:#FFFFFF; --line:#DDE2EA; }
+@media (prefers-color-scheme: dark) {
+  :root { --primary:#8DB0FF; --text:#E8ECF2; --text2:#AAB3C0; --bg:#0B1220; --surface:#141C2B; --line:#2A3446; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin:0; background:var(--bg); color:var(--text); line-height:1.55;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+a { color:var(--primary); }
+header, main, footer { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+header { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px 16px; padding-top:20px; padding-bottom:8px; }
+.brand { display:flex; align-items:center; gap:10px; font-weight:700; font-size:1.15rem; color:var(--text); text-decoration:none; }
+.brand img { width:36px; height:36px; border-radius:8px; }
+nav { display:flex; flex-wrap:wrap; gap:4px 14px; font-size:.95rem; }
+nav a { text-decoration:none; }
+main { background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:8px 24px 24px; margin-top:8px; }
+h1 { font-size:1.7rem; line-height:1.25; margin:20px 0 8px; }
+h2 { font-size:1.2rem; margin:28px 0 6px; }
+h3 { font-size:1.02rem; margin:18px 0 4px; }
+.meta, .muted { color:var(--text2); font-size:.92rem; }
+.promise { border-left:4px solid var(--primary); padding:6px 14px; margin:16px 0; font-size:1.05rem; }
+.hero { text-align:center; padding:12px 0 4px; }
+.hero img { width:120px; height:120px; border-radius:27px; }
+table { width:100%; border-collapse:collapse; font-size:.95rem; margin:8px 0; }
+th, td { text-align:left; vertical-align:top; border-bottom:1px solid var(--line); padding:8px 6px; }
+ol li, ul li { margin:4px 0; }
+footer { color:var(--text2); font-size:.88rem; padding-top:16px; padding-bottom:32px; }
+footer a { color:var(--text2); }

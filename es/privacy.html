@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad · VisitMiles</title>
+<meta name="robots" content="index, follow">
+<link rel="icon" type="image/png" href="../favicon.png">
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" hreflang="en" href="../privacy.html">
+</head>
+<body>
+<header>
+  <a class="brand" href="index.html"><img src="../icon-192.png" alt="" width="36" height="36">VisitMiles</a>
+  <nav><a href="index.html">Inicio</a> <a href="privacy.html">Privacidad</a> <a href="terms.html">Términos</a> <a href="support.html">Soporte</a> <a href="delete-account.html">Eliminar cuenta</a> <a href="../privacy.html" lang="en">English</a></nav>
+</header>
+<main>
+<h1>Política de privacidad</h1>
+<p class="meta">Última actualización: 17 de diciembre de 2026</p>
+<p class="promise">Cada milla de trabajo, registrada para ti. Tus viajes se quedan en tu teléfono y son tuyos. Tu agencia no puede verlos. Nunca verás anuncios. Si dejas de pagar, conservas todos tus viajes.</p>
+<p>Esta política explica exactamente qué guarda la app VisitMiles (iPhone y Android) en tu teléfono, qué sale de él y por qué. Se escribió a partir de lo que el código de la app envía de verdad. Si tienes preguntas, escribe a <a href="mailto:visitmiles.help@gmail.com">visitmiles.help@gmail.com</a>. Si hay diferencias con la versión en inglés, la versión en inglés es la que vale.</p>
+
+<h2>1. Lo que se queda en tu teléfono</h2>
+<p>Tus viajes, la ruta GPS de cada viaje, las direcciones de tus paradas, clientes, lugares, notas, motivos, ajustes y los registros detallados de ubicación y movimiento se guardan en el almacenamiento privado de la app en tu teléfono. No se nos envían. No necesitas cuenta para usar VisitMiles.</p>
+<ul>
+  <li>Los viajes, clientes y lugares eliminados quedan en Eliminados recientemente durante 30 días y luego se borran.</li>
+  <li>Los registros detallados de ubicación y movimiento se borran solos después de 60 días.</li>
+  <li>Todo lo demás se queda hasta que lo borres o desinstales la app.</li>
+</ul>
+
+<h2>2. Lo que sale de tu teléfono (aunque no inicies sesión)</h2>
+<table>
+  <tr><th>Qué</th><th>Se envía a</th><th>Para qué</th></tr>
+  <tr><td><strong>Estadísticas de uso anónimas</strong>: qué pantallas y botones se usaron, por ejemplo "se mostró un paso de configuración", "permiso de ubicación concedido o negado", "se detectó un viaje", "día revisado", "informe creado", "se mostró la pantalla de planes", "resultado de la compra". Los números se redondean en rangos (por ejemplo "5–9 viajes"). También datos generales como el idioma de la app, el tipo de plan (gratis, prueba, mensual, anual, de por vida), si el registro está activado y la marca del teléfono en Android.</td><td>Google (Firebase Analytics)</td><td>Para saber qué funciones sirven y corregir problemas.</td></tr>
+  <tr><td>Datos que el SDK de Firebase recoge por su cuenta: un identificador aleatorio de instalación, modelo del dispositivo, versión del sistema y de la app, región aproximada (calculada a partir de tu dirección IP, no del GPS) y eventos automáticos de compras dentro de la app.</td><td>Google (Firebase Analytics)</td><td>Estadísticas. No se vinculan con tu identidad.</td></tr>
+  <tr><td><strong>Informes de fallos</strong>: el error técnico, modelo del dispositivo, versión del sistema y de la app, y un código de error corto.</td><td>Google (Firebase Crashlytics)</td><td>Para corregir fallos.</td></tr>
+  <tr><td>Descarga de ajustes de la app (por ejemplo, el límite mensual de viajes gratis).</td><td>Google (Firebase Remote Config)</td><td>Para ajustar valores sin actualizar la app.</td></tr>
+  <tr><td>Estado de compras y suscripciones.</td><td>Apple App Store / Google Play</td><td>Para activar VisitMiles Pro. Nunca vemos tus datos de pago.</td></tr>
+  <tr><td>Coordenadas de una parada, para convertirlas en dirección; el texto de la dirección que escribes al buscar tu casa, un cliente o un lugar (se envía mientras escribes, para sugerir resultados); y los mosaicos del mapa de la zona que ves.</td><td>Los servicios de mapas de tu teléfono (búsqueda de Apple Maps en iPhone, el geocodificador de Google y Google Maps en Android)</td><td>Para encontrar direcciones y mostrar mapas de tus viajes. VisitMiles solo guarda en tu teléfono la dirección que eliges; VisitMiles no guarda el texto de la búsqueda. Las políticas de privacidad de Apple y Google cubren estos servicios.</td></tr>
+  <tr><td>Verificación de integridad del dispositivo (Apple App Attest / Google Play Integrity), desde el primer inicio.</td><td>Apple / Google, mediante Firebase App Check</td><td>Para que solo la app VisitMiles auténtica pueda usar nuestros servicios de Firebase (descarga de ajustes, copia de seguridad). Sin datos personales.</td></tr>
+</table>
+<p><strong>Las estadísticas de uso y los informes de fallos nunca incluyen</strong> ubicaciones, direcciones, nombres de clientes o lugares, notas, nada que escribas, correos electrónicos, millas exactas ni cantidades exactas de dinero. La app no usa identificador de publicidad (ni IDFA ni el ID de publicidad de Android), no muestra anuncios y no te rastrea en apps o sitios de otras empresas.</p>
+<p>Las estadísticas de uso y los informes de fallos están activados en la versión de la tienda y no hay un interruptor para desactivarlos; VisitMiles solo se ofrece en Estados Unidos. Google guarda los datos de eventos de estadísticas hasta 14 meses (el plazo que fijamos en la consola de estadísticas) y los informes de fallos 90 días.</p>
+
+<h2>3. Copia de seguridad opcional (solo si inicias sesión)</h2>
+<p>Si decides iniciar sesión con Apple o Google (Ajustes › Cuenta y copia de seguridad), VisitMiles guarda una copia privada para que puedas pasar tus viajes a un teléfono nuevo. Usa Google Firebase Authentication y Cloud Firestore.</p>
+<ul>
+  <li><strong>Qué se copia:</strong> el ID de tu cuenta y el correo que nos da tu proveedor de inicio de sesión (con Iniciar sesión con Apple puede ser un correo oculto de reenvío); tus viajes (horas, direcciones de inicio y fin, distancias, clasificación, cliente, notas y motivo); una ruta simplificada de cada viaje (hasta 500 puntos); tus clientes, lugares y ajustes; y un pequeño registro de la copia (nombre del dispositivo, plataforma, número de viajes, versión de la app).</li>
+  <li><strong>Nunca se copia:</strong> los registros detallados de ubicación y movimiento, ni el estado interno del registro.</li>
+  <li><strong>Protección:</strong> cifrada en tránsito (TLS) y en reposo (claves administradas por Google). Las reglas de la base de datos solo permiten que tu cuenta, con la sesión iniciada, lea o escriba tu copia. Las solicitudes se verifican con Firebase App Check (ver la sección 2).</li>
+  <li><strong>Nuestro acceso:</strong> solo podemos llegar a la base de datos desde la consola de administración de Google, y no miramos las copias salvo que nos pidas ayuda o la ley lo exija.</li>
+  <li><strong>Cuánto tiempo:</strong> hasta que desactives y borres la copia, o elimines tu cuenta (ver <a href="delete-account.html">Eliminar tu cuenta</a>).</li>
+</ul>
+
+<h2>4. Cuando nos escribes o envías registros</h2>
+<p>"Contactar a soporte" abre tu app de correo dirigida a visitmiles.help@gmail.com, con la versión de la app, plataforma, dispositivo, estado del registro y plan ya escritos, sin ubicación ni datos de viajes. "Enviar registros" comparte el archivo detallado de ubicación y movimiento solo cuando lo tocas y eliges a dónde enviarlo. Usamos lo que nos envías solo para ayudarte y borramos los archivos de registro dentro de los 30 días después de cerrar tu caso (registros de pruebas beta: dentro de los 60 días después de terminar la prueba).</p>
+
+<h2>5. Nunca compartimos tus datos</h2>
+<p>No vendemos ni compartimos tu información personal. Ningún dato va a tu agencia, empleador, aseguradoras, corredores de datos ni anunciantes. Las únicas empresas que participan son los proveedores de servicios mencionados arriba (Google Firebase, Apple, Google Play), que actúan para nosotros.</p>
+
+<h2>6. Tus opciones</h2>
+<ul>
+  <li>Desactiva el registro automático cuando quieras: Ajustes › Registro automático, o quita el acceso a la ubicación en los ajustes del teléfono.</li>
+  <li>Exporta todos tus viajes: Ajustes › Privacidad y datos › Exportar todos mis viajes (CSV).</li>
+  <li>Elimina tu copia y tu cuenta en la app: Ajustes › Cuenta y copia de seguridad › Eliminar cuenta y copia de seguridad.</li>
+  <li>Borra todo lo de este teléfono: Ajustes › Privacidad y datos › Borrar todo de este teléfono (tu copia en línea, si la tienes, se conserva).</li>
+  <li>Al desinstalar la app se borra todo lo guardado en el teléfono.</li>
+</ul>
+<p>Para preguntar qué datos tenemos de ti o pedir que los borremos, escribe a <a href="mailto:visitmiles.help@gmail.com">visitmiles.help@gmail.com</a>.</p>
+
+<h2>7. Menores</h2>
+<p>VisitMiles es una herramienta de trabajo para adultos y no está dirigida a menores de 13 años. No recogemos a sabiendas información de menores.</p>
+
+<h2>8. Cambios</h2>
+<p>Si esta política cambia, actualizaremos esta página y la fecha de arriba. Los cambios importantes también se indicarán en las notas de versión de la app.</p>
+</main>
+<footer>
+  <p>Contacto: <a href="mailto:visitmiles.help@gmail.com">visitmiles.help@gmail.com</a> · © 2026 VisitMiles</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · VisitMiles</title>
+<meta name="robots" content="index, follow">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="stylesheet" href="style.css">
+<link rel="alternate" hreflang="es" href="es/privacy.html">
+</head>
+<body>
+<header>
+  <a class="brand" href="index.html"><img src="icon-192.png" alt="" width="36" height="36">VisitMiles</a>
+  <nav><a href="index.html">Home</a> <a href="privacy.html">Privacy</a> <a href="terms.html">Terms</a> <a href="support.html">Support</a> <a href="delete-account.html">Delete account</a> <a href="es/privacy.html" lang="es">Español</a></nav>
+</header>
+<main>
+<h1>Privacy policy</h1>
+<p class="meta">Last updated: December 17, 2026</p>
+<p class="promise">Every work mile, logged for you. Your trips stay on your phone and stay yours. Your agency can't see them. No ads, ever. If you stop paying, you keep every trip.</p>
+<p>This policy explains exactly what the VisitMiles app (iPhone and Android) keeps on your phone, what leaves it, and why. It was written from what the app's code actually sends. If you have a question, email <a href="mailto:visitmiles.help@gmail.com">visitmiles.help@gmail.com</a>.</p>
+
+<h2>1. What stays on your phone</h2>
+<p>Your trips, the GPS route of each trip, the addresses of your stops, clients, places, notes, purposes, settings and the app's detailed location and motion logs are stored in the app's private storage on your phone. They are not sent to us. No account is needed to use VisitMiles.</p>
+<ul>
+  <li>Deleted trips, clients and places stay in Recently deleted for 30 days, then are removed.</li>
+  <li>Detailed location and motion logs are deleted automatically after 60 days.</li>
+  <li>Everything else stays until you delete it or uninstall the app.</li>
+</ul>
+
+<h2>2. What leaves your phone (even without signing in)</h2>
+<table>
+  <tr><th>What</th><th>Sent to</th><th>Why</th></tr>
+  <tr><td><strong>Anonymous usage stats</strong> — which screens and buttons were used, for example "onboarding step shown", "location permission granted or denied", "a trip was detected", "day reviewed", "report created", "paywall shown", "purchase result". Numbers are rounded into ranges (for example "5–9 trips"). Also general facts like app language, plan type (free, trial, monthly, yearly, lifetime), whether tracking is on, and the phone maker on Android.</td><td>Google (Firebase Analytics)</td><td>To understand which features work and fix problems.</td></tr>
+  <tr><td>Data the Firebase SDK collects on its own: a random app-instance ID, device model, operating-system and app version, approximate region (derived from your IP address, not GPS), and automatic in-app purchase events.</td><td>Google (Firebase Analytics)</td><td>Analytics. Not linked to your identity.</td></tr>
+  <tr><td><strong>Crash reports</strong> — the technical error, device model, OS and app version, and a short error code.</td><td>Google (Firebase Crashlytics)</td><td>To fix crashes.</td></tr>
+  <tr><td>App settings download (for example, the free monthly trip limit).</td><td>Google (Firebase Remote Config)</td><td>To adjust settings without an app update.</td></tr>
+  <tr><td>Purchase and subscription status.</td><td>Apple App Store / Google Play</td><td>To unlock VisitMiles Pro. We never see your payment details.</td></tr>
+  <tr><td>Coordinates of a stop, to turn them into an address; the address text you type when you search for Home, a client or a place (sent as you type, to suggest matches); and map tiles for the area you view.</td><td>Your phone's built-in map services (Apple Maps search on iPhone, the Google geocoder and Google Maps on Android)</td><td>To find addresses and show maps of your trips. VisitMiles keeps only the address you pick, on your phone; the search text itself is not stored by VisitMiles. Apple's and Google's own privacy policies cover these services.</td></tr>
+  <tr><td>Device-integrity check (Apple App Attest / Google Play Integrity), from first launch.</td><td>Apple / Google, via Firebase App Check</td><td>So only the real VisitMiles app can use our Firebase services (settings download, backup). No personal data.</td></tr>
+</table>
+<p><strong>Usage stats and crash reports never include</strong> locations, addresses, client or place names, notes, anything you type, email addresses, exact miles or exact money amounts. The app does not use an advertising ID (no IDFA, no Android advertising ID), shows no ads and does not track you across other companies' apps or websites.</p>
+<p>Usage stats and crash reports are on in the store version of the app and there is no switch to turn them off; VisitMiles is offered only in the United States. Google keeps analytics event data for up to 14 months (the retention we set in the analytics console) and crash reports for 90 days.</p>
+
+<h2>3. Optional backup (only if you sign in)</h2>
+<p>If you choose to sign in with Apple or Google (Settings › Account &amp; backup), VisitMiles keeps a private backup so you can move your trips to a new phone. It uses Google Firebase Authentication and Cloud Firestore.</p>
+<ul>
+  <li><strong>What is backed up:</strong> your account ID and the email your sign-in provider gives us (with Sign in with Apple this can be a hidden relay address); your trips (times, start and end addresses, distances, classification, client, notes and purpose); a simplified route for each trip (up to 500 points); your clients, places and settings; and a small backup record (device name, platform, trip count, app version).</li>
+  <li><strong>Never backed up:</strong> the detailed location and motion logs, and the app's internal tracking state.</li>
+  <li><strong>Protection:</strong> encrypted in transit (TLS) and at rest (Google-managed keys). The database rules let only your signed-in account read or write your backup. Requests are checked with Firebase App Check (see section 2).</li>
+  <li><strong>Our access:</strong> we can reach the database only through Google's admin console, and we don't look at backups except when you ask us for help or the law requires it.</li>
+  <li><strong>How long:</strong> until you turn backup off and delete it, or delete your account (see <a href="delete-account.html">Delete your account</a>).</li>
+</ul>
+
+<h2>4. When you contact us or send logs</h2>
+<p>"Contact support" opens your email app addressed to visitmiles.help@gmail.com, with the app version, platform, device, tracking status and plan filled in — no location or trip data. "Send logs" shares the detailed location and motion log file only when you tap it and choose where to send it. We use what you send only to help you, and delete log files within 30 days after your support case closes (beta-test logs: within 60 days after the test ends).</p>
+
+<h2>5. No sharing, ever</h2>
+<p>We don't sell or share your personal information. No data goes to your agency, employer, insurers, data brokers or advertisers. The only companies involved are the service providers named above (Google Firebase, Apple, Google Play), acting for us.</p>
+
+<h2>6. Your choices</h2>
+<ul>
+  <li>Turn automatic tracking off any time: Settings › Automatic tracking, or remove location access in your phone's settings.</li>
+  <li>Export all your trips: Settings › Privacy &amp; data › Export all my trips (CSV).</li>
+  <li>Delete your backup and account in the app: Settings › Account &amp; backup › Delete account and backup.</li>
+  <li>Delete everything on this phone: Settings › Privacy &amp; data › Delete everything on this phone (your online backup, if any, is kept).</li>
+  <li>Uninstalling the app removes everything stored on the phone.</li>
+</ul>
+<p>To ask what we hold about you, or to have it deleted, email <a href="mailto:visitmiles.help@gmail.com">visitmiles.help@gmail.com</a>.</p>
+
+<h2>7. Children</h2>
+<p>VisitMiles is a work tool for adults and is not directed to children under 13. We don't knowingly collect information from children.</p>
+
+<h2>8. Changes</h2>
+<p>If this policy changes, we will update this page and the date above. Important changes will also be noted in the app's release notes.</p>
+</main>
+<footer>
+  <p>Contact: <a href="mailto:visitmiles.help@gmail.com">visitmiles.help@gmail.com</a> · © 2026 VisitMiles</p>
+</footer>
+</body>
+</html>
